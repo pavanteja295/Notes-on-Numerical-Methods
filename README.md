@@ -1,6 +1,6 @@
-# Numerical Algorithms - Course Notes
+# Notes on Numerical Methods
 
-These are some of my incomplete personal notes based out of the book,  [Numerical Algorithms by Justin Solomon],(https://people.csail.mit.edu/jsolomon/share/book/numerical_book.pdf).
+These are some of my incomplete personal notes based on the book [Numerical Algorithms by Justin Solomon](https://people.csail.mit.edu/jsolomon/share/book/numerical_book.pdf).
 
 ## Contents
 
